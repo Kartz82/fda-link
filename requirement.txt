@@ -1,0 +1,7 @@
+cat << 'EOF' > requirements.txt
+pandas
+numpy
+matplotlib
+seaborn
+jupyter
+EOF
